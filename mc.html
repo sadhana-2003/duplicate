@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Planner</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🗓️ My Daily Planner</h1>
+    <p id="current-date"></p>
+  </header>
+
+  <main>
+    <section id="task-input">
+      <input type="text" id="task-desc" placeholder="Enter your task" />
+      <input type="time" id="task-time" />
+      <button id="add-task">Add Task</button>
+    </section>
+
+    <section id="task-list">
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
